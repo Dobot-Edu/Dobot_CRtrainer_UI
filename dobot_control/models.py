@@ -1,0 +1,45 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from time import monotonic
+from typing import Any
+
+
+Pose6 = list[float]
+Vec3 = list[float]
+Quat = list[float]
+
+
+@dataclass
+class RobotState:
+    connected: bool = False
+    enabled: bool = False
+    pose_mm_deg: Pose6 = field(default_factory=lambda: [350.0, 0.0, 350.0, 180.0, 0.0, 0.0])
+    q_actual_deg: list[float] = field(default_factory=list)
+    q_target_deg: list[float] = field(default_factory=list)
+    target_pose_mm_deg: Pose6 = field(default_factory=list)
+    q_actual_velocity_deg_s: list[float] = field(default_factory=list)
+    tcp_speed_actual_mm_deg_s: list[float] = field(default_factory=list)
+    tcp_force_actual: list[float] = field(default_factory=list)
+    robot_mode: int | None = None
+    safety_state: int | None = None
+    error_status: int = 0
+    collision_state: int = 0
+    speed_scaling: float | None = None
+    last_feedback_monotonic: float = field(default_factory=monotonic)
+    message: str = ""
+
+    @property
+    def feedback_age_s(self) -> float:
+        return monotonic() - self.last_feedback_monotonic
+
+
+@dataclass
+class TeleopCommand:
+    allowed: bool
+    target_pose_mm_deg: Pose6 | None = None
+    target_joint_positions_deg: list[float] | None = None
+    reason: str = ""
+    clutched: bool = False
+    control_source: str = "master_hand"
+    control_mode: str = "servo_j"

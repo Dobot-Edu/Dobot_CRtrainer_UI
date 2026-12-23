@@ -1,0 +1,83 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Keep dobot_config/teleop.ini tracked. Backups and unfinished writes stay local.
+/dobot_config/*.bak
+/dobot_config/*.ini.bak.*
+/dobot_config/.teleop-*
+/dobot_config/*.local.ini
+*.local
+training-config.json
+
+# Model/download caches
+.cache/
+**/.cache/
+huggingface/
+wandb/
+
+# Collected and converted datasets are local runtime artifacts
+/datasets/**
+!/datasets/.gitkeep
+
+# Checkpoints, optimizer states, logs and inference videos
+/outputs/**
+!/outputs/.gitkeep
+**/checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.engine
+*.safetensors
+
+# Generated archives and temporary recordings
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.mp4
+*.avi
+*.mkv
+*.npz
+*.npy
+*.parquet
+*.hdf5
+frames.jsonl
+*.log
+*.tmp
+
+# Editable-install metadata
+*.egg-info/
+
+# Local rollback snapshots
+/backups/
+
+node_modules/
+dist/
+/operator_ui/backend/runtime/

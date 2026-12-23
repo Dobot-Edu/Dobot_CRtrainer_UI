@@ -1,0 +1,9 @@
+"""Action provider interface used by the single-arm teleoperation loop."""
+from typing import Protocol
+from .models import MasterHandInput
+
+
+class Agent(Protocol):
+    def act(self, obs: dict) -> MasterHandInput | None: ...
+    def set_torque(self, enabled: bool) -> None: ...
+    def get_keys(self) -> tuple[bool, bool] | None: ...
