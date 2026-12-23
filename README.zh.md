@@ -7,7 +7,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-22.12%2B-43853D?logo=nodedotjs&logoColor=white)
 ![LeRobot](https://img.shields.io/badge/LeRobot-v3-F9C642)
 ![Dobot CR5A](https://img.shields.io/badge/Dobot-CR5A-0054C6)
-![RealSense](https://img.shields.io/badge/RealSense-Top%20%2B%20Wrist-0877F9)
 ![ACT and Pi0.5](https://img.shields.io/badge/Policy-ACT%20%2F%20Pi0.5-6953B8)
 
 通过 Dynamixel 主手遥操 Dobot CR5A，用顶视和腕视相机采集轨迹。工作台支持 LeRobot v3 数据转换、ACT 和 π0.5 训练与推理。

@@ -7,7 +7,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-22.12%2B-43853D?logo=nodedotjs&logoColor=white)
 ![LeRobot](https://img.shields.io/badge/LeRobot-v3-F9C642)
 ![Dobot CR5A](https://img.shields.io/badge/Dobot-CR5A-0054C6)
-![RealSense](https://img.shields.io/badge/RealSense-Top%20%2B%20Wrist-0877F9)
 ![ACT and Pi0.5](https://img.shields.io/badge/Policy-ACT%20%2F%20Pi0.5-6953B8)
 
 Teleoperate a Dobot CR5A with a Dynamixel leader and record demonstrations with top and wrist cameras. The workbench converts recordings to LeRobot v3 and supports ACT and π0.5 training and inference.
